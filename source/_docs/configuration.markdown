@@ -27,9 +27,9 @@ Example of a configuration.yaml file, accessed using the File editor app on a Ho
 
 How you edit your `configuration.yaml` file depends on your editor preferences and the [installation type](/installation/#about-installation-types) you used to set up Home Assistant. Follow these steps:
 
-1. [Set up file access and prepare an editor](#set-up-file-access-and-prepare-an-editor).
-2. [Find the configuration directory](#find-the-configuration-directory).
-3. [Edit the `configuration.yaml` file](#edit-the-configuration-file).
+1. [Set up file access and prepare an editor](#to-set-up-file-access-and-prepare-an-editor).
+2. [Find the configuration directory](#to-find-the-configuration-directory).
+3. [Edit the `configuration.yaml` file](#to-edit-the-configuration-file).
 4. Save your changes and [reload the configuration](#reloading-the-configuration-to-apply-changes) to apply the changes.
 
 ### To set up file access and prepare an editor
